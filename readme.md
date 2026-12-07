@@ -275,3 +275,5 @@ The official [GoogleCloudPlatform/awesome-google-cloud](https://github.com/Googl
 ## Contributing
 
 Contributions are welcome! Please read the [contribution guidelines](contributing.md) first. In short: one link per pull request, keep descriptions concise and neutral, and make sure the resource is genuinely useful and actively maintained. Pull requests that pass the automated check are merged automatically.
+
+More lists by the same maintainer: [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard) and [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites). Follow [@LF3551](https://github.com/LF3551) to see new ones.
