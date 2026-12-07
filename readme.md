@@ -6,6 +6,8 @@
 
 [![Link check](https://github.com/LF3551/awesome-gcp/actions/workflows/links.yml/badge.svg)](https://github.com/LF3551/awesome-gcp/actions/workflows/links.yml)
 
+⭐ If this list saves you time, star it: stars help other people find it. For the maintainer's other lists and new ones, [follow @LF3551](https://github.com/LF3551).
+
 Google Cloud is the suite of cloud services that runs on the same infrastructure Google uses internally. This list collects official tooling, open-source projects, and learning material for building, securing, and operating workloads on it, from the first `gcloud` command to a production landing zone.
 
 The official [GoogleCloudPlatform/awesome-google-cloud](https://github.com/GoogleCloudPlatform/awesome-google-cloud) list has been archived since 2024. This list continues it with three rules: every link is checked automatically every week, descriptions stay short and factual, and contributions that pass the automated check are merged within minutes. Missing something? See [Contributing](#contributing).
@@ -276,4 +278,4 @@ The official [GoogleCloudPlatform/awesome-google-cloud](https://github.com/Googl
 
 Contributions are welcome! Please read the [contribution guidelines](contributing.md) first. In short: one link per pull request, keep descriptions concise and neutral, and make sure the resource is genuinely useful and actively maintained. Pull requests that pass the automated check are merged automatically.
 
-More lists by the same maintainer: [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard) and [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites). Follow [@LF3551](https://github.com/LF3551) to see new ones.
+More lists by the same maintainer: [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard) and [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites).
