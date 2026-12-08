@@ -111,6 +111,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [kubeip](https://github.com/doitintl/kubeip) - Assigns reserved static external IP addresses to GKE nodes.
 - [GKE Autopilot vs Standard in 2026](https://www.alekseialeinikov.com/en/blog/topics/cloud/gke-autopilot-vs-standard-2026) - Compares node ownership, billing models and Autopilot limitations, with a decision guide for platform teams.
 - [GKE Gateway API vs Ingress](https://www.alekseialeinikov.com/en/blog/topics/cloud/gke-gateway-api-vs-ingress-2026) - Explains GKE GatewayClasses, the proxy-only subnet for regional clusters and when to replace self-hosted nginx.
+- [Secure-by-Default GKE Reference Architecture](https://www.alekseialeinikov.com/en/blog/topics/architecture/secure-by-default-gke-reference-architecture-2026) - Reference design for hardened GKE clusters: Workload Identity, private clusters, Binary Authorization, OPA or Kyverno admission, runtime hardening and observability.
 
 ## Networking
 
@@ -188,6 +189,8 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Berglas](https://github.com/GoogleCloudPlatform/berglas) - CLI and library for storing and retrieving secrets with Secret Manager and Cloud KMS.
 - [Checkov](https://github.com/bridgecrewio/checkov) - Static analysis for Terraform and other infrastructure code with built-in Google Cloud policies.
 - [GCP IAM Privilege Escalation](https://github.com/RhinoSecurityLabs/GCP-IAM-Privilege-Escalation) - Research and scripts showing IAM permission combinations that allow privilege escalation.
+- [Workload Identity Federation on GCP](https://www.alekseialeinikov.com/en/blog/topics/security/kill-service-account-keys-workload-identity-federation-2026) - Removes service account keys with keyless GitHub Actions, the attribute_condition trap and a zero-downtime migration.
+- [DIY CSPM on GCP](https://www.alekseialeinikov.com/en/blog/topics/security/build-your-own-cspm-gcp-security-command-center-vs-open-source-2026) - Compares Security Command Center with Prowler, Cloud Custodian and Steampipe for posture management, with architecture, commands and trade-offs.
 
 ## Observability
 
@@ -229,6 +232,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Infracost](https://github.com/infracost/infracost) - Shows cost estimates for Terraform changes in pull requests, with Google Cloud pricing support.
 - [OpenCost](https://github.com/opencost/opencost) - CNCF project for Kubernetes cost allocation, with GKE and Google Cloud billing integration.
 - [The Cloud Bill You Did Not Estimate](https://www.alekseialeinikov.com/en/blog/topics/cloud/cloud-cost-optimization-2026-aws-vs-gcp-vs-azure) - Costs egress, Cloud NAT, cross-zone traffic and the GKE control plane fee from Google Cloud pricing docs, compared with AWS and Azure.
+- [Google Cloud Budget Spend Caps](https://www.alekseialeinikov.com/en/blog/topics/cloud/google-cloud-budget-spend-caps-what-they-actually-stop) - Which services budget spend caps can stop, the API rules for credits, and what keeps costing money, such as GKE, Cloud NAT and commitments.
 
 ## Architecture & Decision Tools
 
@@ -241,6 +245,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [GCPing](https://gcping.com) - Web tool that measures your latency to every Google Cloud region.
 - [GCP instances reference](https://gcpinstances.doit.com) - Searchable reference of Compute Engine machine types and pricing.
 - [App Engine vs Cloud Run](https://www.alekseialeinikov.com/en/blog/topics/cloud/app-engine-vs-cloud-run-2026) - Cost comparison of always-on Cloud Run and App Engine flexible, with migration pitfalls.
+- [Pub/Sub vs Eventarc](https://www.alekseialeinikov.com/en/blog/topics/architecture/pubsub-vs-eventarc-2026-event-driven-gcp-without-spaghetti) - Decision guide for event-driven designs on Google Cloud, with idempotent consumers and dead-letter queues.
 
 ## Samples & Templates
 
