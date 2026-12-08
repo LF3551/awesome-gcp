@@ -47,6 +47,14 @@ New categories, edits to existing entries and other changes are welcome too; the
 
 All links are re-checked every week. Broken links are reported in an issue labeled `maintenance`.
 
+## Show that your project is listed
+
+Entries that pass the automated check are merged within minutes and appear on the [searchable list](https://lf3551.github.io/awesome-gcp/). You can then add this badge to your project's README:
+
+```markdown
+[![Listed in Awesome GCP](https://img.shields.io/badge/Listed_in-Awesome_GCP-1a73e8?logo=googlecloud&logoColor=white)](https://github.com/LF3551/awesome-gcp)
+```
+
 ## Local checks
 
 ```bash
