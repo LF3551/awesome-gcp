@@ -51,7 +51,9 @@ export function analyze(base, head, patch) {
   const target = headEntries.find((e) => e.line === added[0]);
   const section = target?.section;
   const allowed = new Set(baseEntries.map((e) => e.section).filter((s) => !SKIP_SECTIONS.has(s)));
-  add(Boolean(section) && allowed.has(section), `Placed in an existing category (${section || 'none'})`);
+  // The category name comes from the pull request: plain characters only in the public report.
+  const shown = String(section || 'none').replace(/[^A-Za-z0-9 ,.'&/-]/g, '').slice(0, 60);
+  add(Boolean(section) && allowed.has(section), `Placed in an existing category (${shown})`);
   if (section && allowed.has(section)) {
     const mates = headEntries.filter((e) => e.section === section);
     add(mates[mates.length - 1] === target, 'Added at the bottom of the category');
@@ -65,6 +67,16 @@ export function probeChecks(p) {
   const ok = (p.status >= 200 && p.status < 400) || p.status === 403 || p.status === 429;
   return [{ ok, label: `Link responds (${p.status ? `HTTP ${p.status}` : p.error || 'no response'})` }];
 }
+
+// Offered when an entry passes: a badge for the project's README, linking back to the list.
+export const BADGE_MARKDOWN = '[![Listed in Awesome GCP](https://img.shields.io/badge/Listed_in-Awesome_GCP-1a73e8?logo=googlecloud&logoColor=white)](https://github.com/LF3551/awesome-gcp)';
+const THANKS = `Thanks for adding it! If the list is useful to you, a star on the repository helps other people find it, and you can follow [@LF3551](https://github.com/LF3551) for new lists.
+
+Once it is merged, it also appears on the [searchable list](https://lf3551.github.io/awesome-gcp/), and you can show that it is listed:
+
+\`\`\`markdown
+${BADGE_MARKDOWN}
+\`\`\``;
 
 async function gh(path) {
   const res = await fetch(`https://api.github.com${path}`, {
@@ -118,7 +130,7 @@ function finalize() {
   const ok = checks.length > 0 && checks.every((c) => c.ok);
   const rows = checks.map((c) => `| ${c.ok ? 'Pass' : 'Fail'} | ${c.label} |`).join('\n');
   const verdict = ok
-    ? 'All checks passed. This pull request will be merged automatically once the required CI checks are green.'
+    ? `All checks passed. This pull request will be merged automatically once the required CI checks are green.\n\n${THANKS}`
     : 'Some checks need attention. Fix the failed rows and push again, or wait for the maintainer to review it manually.';
   writeFileSync('report.md', `Automated entry check\n\n| Result | Check |\n| --- | --- |\n${rows}\n\n${verdict}\n`);
   out('ok', ok);

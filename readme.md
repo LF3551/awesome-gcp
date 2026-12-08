@@ -4,7 +4,7 @@
 
 > A curated list of tools, libraries, and resources for [Google Cloud](https://cloud.google.com).
 
-[![Link check](https://github.com/LF3551/awesome-gcp/actions/workflows/links.yml/badge.svg)](https://github.com/LF3551/awesome-gcp/actions/workflows/links.yml)
+![Resources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flf3551.github.io%2Fawesome-gcp%2Fresources.json&query=%24.count&label=resources&color=1a73e8) ![GitHub stars of listed repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flf3551.github.io%2Fawesome-gcp%2Fresources.json&query=%24.totalStars&label=stars%20of%20listed%20repos&color=1a73e8) [![Link check](https://github.com/LF3551/awesome-gcp/actions/workflows/links.yml/badge.svg)](https://github.com/LF3551/awesome-gcp/actions/workflows/links.yml)
 
 ⭐ If this list saves you time, star it: stars help other people find it. For the maintainer's other lists and new ones, [follow @LF3551](https://github.com/LF3551).
 
@@ -12,8 +12,11 @@ Google Cloud is the suite of cloud services that runs on the same infrastructure
 
 The official [GoogleCloudPlatform/awesome-google-cloud](https://github.com/GoogleCloudPlatform/awesome-google-cloud) list has been archived since 2024. This list continues it with three rules: every link is checked automatically every week, descriptions stay short and factual, and contributions that pass the automated check are merged within minutes. Missing something? See [Contributing](#contributing).
 
+**[Search and sort every resource by GitHub stars and recent activity](https://lf3551.github.io/awesome-gcp/)**, or take the list with its GitHub data as [resources.json](https://lf3551.github.io/awesome-gcp/resources.json).
+
 ## Contents
 
+- [Use the data](#use-the-data)
 - [Official Tools & SDKs](#official-tools--sdks)
 - [Infrastructure as Code](#infrastructure-as-code)
 - [Serverless](#serverless)
@@ -32,6 +35,17 @@ The official [GoogleCloudPlatform/awesome-google-cloud](https://github.com/Googl
 - [Community & Reference](#community--reference)
 - [Curated Lists](#curated-lists)
 - [Blogs & Newsletters](#blogs--newsletters)
+
+## Use the data
+
+Every week the list is published with live GitHub data for each repository: stars, forks, last commit, language, license and whether it is archived. Build on it, compare tools, or feed it to your own scripts.
+
+```js
+const { resources } = await (await fetch('https://lf3551.github.io/awesome-gcp/resources.json')).json();
+const terraform = resources.filter((r) => r.section === 'Infrastructure as Code' && r.github).sort((a, b) => b.github.stars - a.github.stars);
+```
+
+The searchable list registers a WebMCP tool, `search_resources`, so AI agents in the browser can query it too.
 
 ## Official Tools & SDKs
 
@@ -278,4 +292,4 @@ The official [GoogleCloudPlatform/awesome-google-cloud](https://github.com/Googl
 
 Contributions are welcome! Please read the [contribution guidelines](contributing.md) first. In short: one link per pull request, keep descriptions concise and neutral, and make sure the resource is genuinely useful and actively maintained. Pull requests that pass the automated check are merged automatically.
 
-More lists by the same maintainer: [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard) and [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites).
+More lists by the same maintainer: [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard) and [Awesome WebMCP Sites](https://github.com/LF3551/awesome-webmcp-sites). Maintained by [Aleksei Aleinikov](https://www.alekseialeinikov.com).

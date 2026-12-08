@@ -1,3 +1,5 @@
 node_modules/
 report.md
 lychee/
+_site/
+resources.json

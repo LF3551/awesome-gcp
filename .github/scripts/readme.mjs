@@ -1,5 +1,5 @@
 export const ENTRY = /^- \[([^\]]+)\]\((https:\/\/[^)\s]+)\) - (.+)$/;
-export const SKIP_SECTIONS = new Set(['Contents', 'Contributing', 'License']);
+export const SKIP_SECTIONS = new Set(['Contents', 'Use the data', 'Contributing', 'License']);
 
 export function parseEntries(text) {
   const out = [];
