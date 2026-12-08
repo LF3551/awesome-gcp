@@ -29,6 +29,7 @@ A pull request that adds one entry and passes the automated check is merged with
 - Abandoned or archived projects (unless of clear historical value, clearly flagged).
 - Purely promotional links with no practical value.
 - Paid resources presented as free.
+- Links from a resource's own authors or vendors that do not say so in the pull request, and links sent to many lists at once to build backlinks. Your own work is welcome when you state the affiliation.
 
 ## How the automated check works
 
