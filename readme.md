@@ -92,6 +92,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Functions Framework](https://github.com/GoogleCloudPlatform/functions-framework) - Open-source framework for writing portable functions that run locally, on Cloud Run, and on other platforms.
 - [Cloud Run Button](https://github.com/GoogleCloudPlatform/cloud-run-button) - Adds a one-click deploy to Cloud Run button to a Git repository README.
 - [Cloud Run FAQ](https://github.com/ahmetb/cloud-run-faq) - Community answers to frequent Cloud Run questions on limits, pricing, and design.
+- [gcrun](https://github.com/zitrocy/gcrun) - A k9s-style terminal UI for Cloud Run, reusing your existing gcloud login.
 
 ## Kubernetes & GKE
 
