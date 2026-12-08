@@ -168,6 +168,8 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 
 ## Security & IAM
 
+- [SQL Injection in Google BigQuery: Testing and Mitigations](https://en.hackita.it/articoli/sql-injection-bigquery/) - Practical reference for assessing SQL injection in BigQuery, including GoogleSQL-specific UNION, error-based and blind techniques, dataset enumeration, and parameterized-query mitigations.
+
 - [Security Command Center](https://cloud.google.com/security-command-center/docs) - Centralized security and risk management platform for Google Cloud.
 - [gcpdiag](https://github.com/GoogleCloudPlatform/gcpdiag) - Command-line diagnostics tool that finds common issues in Google Cloud projects.
 - [Policy Analyzer](https://cloud.google.com/policy-intelligence/docs/policy-analyzer-overview) - Tool for finding which principals have access to which resources.
