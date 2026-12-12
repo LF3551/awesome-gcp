@@ -191,6 +191,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [GCP IAM Privilege Escalation](https://github.com/RhinoSecurityLabs/GCP-IAM-Privilege-Escalation) - Research and scripts showing IAM permission combinations that allow privilege escalation.
 - [Workload Identity Federation on GCP](https://www.alekseialeinikov.com/en/blog/topics/security/kill-service-account-keys-workload-identity-federation-2026) - Removes service account keys with keyless GitHub Actions, the attribute_condition trap and a zero-downtime migration.
 - [DIY CSPM on GCP](https://www.alekseialeinikov.com/en/blog/topics/security/build-your-own-cspm-gcp-security-command-center-vs-open-source-2026) - Compares Security Command Center with Prowler, Cloud Custodian and Steampipe for posture management, with architecture, commands and trade-offs.
+- [Workload Identity Federation for GitHub Actions and GitLab CI](https://devtoolhub.com/gcp-workload-identity-federation-github-actions-gitlab-ci/) - Keyless authentication from GitHub Actions and GitLab CI to Google Cloud, with setup, propagation delay and attribute-condition behaviour tested.
 
 ## Observability
 
