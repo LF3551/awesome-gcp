@@ -267,6 +267,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Google SRE books](https://sre.google/books/) - Free online editions of the Site Reliability Engineering books written by Google engineers.
 - [Google Cloud certification path selector](https://certquestions.app/tools/which-google-cloud-certification/) - Free role-based study path suggestions using experience and learning goals, with methodology and links to exam guides.
 - [BytePatterns](https://bytepatterns.com/google-cloud-certifications) - Google Cloud certification practice exams with every answer option explained; one free full exam per certification, extra forms are paid.
+- [IT Playbook Google Cloud course](https://itplaybook.org/courses/gcp-fundamentals/index.html) - Text course with audio narration on core Google Cloud services and architecture; chapter 1 is free, later chapters need a paid membership.
 
 ## Community & Reference
 
