@@ -269,6 +269,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Google Cloud certification path selector](https://certquestions.app/tools/which-google-cloud-certification/) - Free role-based study path suggestions using experience and learning goals, with methodology and links to exam guides.
 - [BytePatterns](https://bytepatterns.com/google-cloud-certifications) - Google Cloud certification practice exams with every answer option explained; one free full exam per certification, extra forms are paid.
 - [IT Playbook Google Cloud course](https://itplaybook.org/courses/gcp-fundamentals/index.html) - Text course with audio narration on core Google Cloud services and architecture; chapter 1 is free, later chapters need a paid membership.
+- [Google Cloud Gen AI Leader Service & Strategy Picker](https://nextgencertprep.com/tools/gcp-genai-leader-service-picker/) - Free zero-login decision matrix for 12 Google Cloud Generative AI Leader scenarios (Workspace, Agent Builder, Model Garden, RAG, ROI) with official doc links and a 6-question check.
 
 ## Community & Reference
 
