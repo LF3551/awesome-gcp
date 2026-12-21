@@ -79,6 +79,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Infrastructure Manager](https://cloud.google.com/infrastructure-manager/docs) - Managed service that runs Terraform deployments on Google Cloud.
 - [Bulk export to Terraform](https://cloud.google.com/docs/terraform/resource-management/export) - Guide for exporting existing Google Cloud resources to Terraform configuration with gcloud.
 - [Magic Modules](https://github.com/GoogleCloudPlatform/magic-modules) - Code generator behind the Terraform Google provider, where provider changes are contributed.
+- [oxid](https://github.com/ops0-ai/oxid) - Engine that runs Terraform and OpenTofu configurations, including ones that use the Google provider, with a state row and lock per resource in SQLite or PostgreSQL.
 
 ## Serverless
 
