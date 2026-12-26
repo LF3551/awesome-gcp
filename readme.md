@@ -249,6 +249,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [GCP instances reference](https://gcpinstances.doit.com) - Searchable reference of Compute Engine machine types and pricing.
 - [App Engine vs Cloud Run](https://www.alekseialeinikov.com/en/blog/topics/cloud/app-engine-vs-cloud-run-2026) - Cost comparison of always-on Cloud Run and App Engine flexible, with migration pitfalls.
 - [Pub/Sub vs Eventarc](https://www.alekseialeinikov.com/en/blog/topics/architecture/pubsub-vs-eventarc-2026-event-driven-gcp-without-spaghetti) - Decision guide for event-driven designs on Google Cloud, with idempotent consumers and dead-letter queues.
+- [XYZ Architecture Studio](https://xyzicon.com/) - Official Google Cloud, Kubernetes and other cloud icons to copy as SVG or PNG, and a browser studio that turns Terraform or Mermaid into architecture diagrams.
 
 ## Samples & Templates
 
