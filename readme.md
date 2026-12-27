@@ -141,6 +141,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Spanner Migration Tool](https://github.com/GoogleCloudPlatform/spanner-migration-tool) - Assesses schemas and migrates data from MySQL, PostgreSQL, and other sources to Spanner.
 - [Cloud Storage FUSE](https://github.com/GoogleCloudPlatform/gcsfuse) - Mounts Cloud Storage buckets as local file systems.
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Open-source MCP server that connects AI agents to AlloyDB, Cloud SQL, Spanner, BigQuery, and other databases.
+- [BucketPilot](https://bucketpilot.io) - Paid web app that searches Cloud Storage buckets by file name, runs scheduled backups, and migrates data in from S3, Azure, and servers. Connects with a service account HMAC key.
 
 ## Data & AI
 
