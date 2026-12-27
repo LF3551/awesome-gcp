@@ -166,6 +166,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [Dataflow Templates](https://github.com/GoogleCloudPlatform/DataflowTemplates) - Google-provided Apache Beam templates for common Dataflow pipelines.
 - [Apache Beam](https://github.com/apache/beam) - Unified programming model for batch and streaming pipelines that run on Dataflow.
 - [Google ADK 2.x: Building Production AI Agents](https://www.alekseialeinikov.com/en/blog/topics/cloud/google-adk-build-production-ai-agents-2026) - Walkthrough of building, evaluating and deploying agents with Agent Development Kit 2.x, including upgrade changes from 1.x.
+- [Gemini by Example](https://geminibyexample.com) - Annotated, runnable Python examples for the Google Gen AI SDK covering text, multimodal, tools, caching, and the Interactions API.
 
 ## Security & IAM
 
