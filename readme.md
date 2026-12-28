@@ -239,6 +239,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [The Cloud Bill You Did Not Estimate](https://www.alekseialeinikov.com/en/blog/topics/cloud/cloud-cost-optimization-2026-aws-vs-gcp-vs-azure) - Costs egress, Cloud NAT, cross-zone traffic and the GKE control plane fee from Google Cloud pricing docs, compared with AWS and Azure.
 - [Google Cloud Budget Spend Caps](https://www.alekseialeinikov.com/en/blog/topics/cloud/google-cloud-budget-spend-caps-what-they-actually-stop) - Which services budget spend caps can stop, the API rules for credits, and what keeps costing money, such as GKE, Cloud NAT and commitments.
 - [QueryTroll](https://github.com/redpeak-software/querytroll-action) - Offline SQL and dbt cost linter for BigQuery and Snowflake that flags full-table scans, unpartitioned queries, and silent correctness issues in CI without warehouse credentials.
+- [terraform-aws-gcp-idle-cost-guard](https://github.com/arnabm14/production-guardrails-cli/tree/main/tools/terraform-aws-gcp-idle-cost-guard) - Offline Terraform cost linter for Google Cloud and AWS that flags unpartitioned BigQuery tables, oversized non-production Cloud SQL, GCS buckets without lifecycle rules and fixed GKE node pools.
 
 ## Architecture & Decision Tools
 
