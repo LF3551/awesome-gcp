@@ -223,6 +223,7 @@ The searchable list registers a WebMCP tool, `search_resources`, so AI agents in
 - [gcloud emulators](https://cloud.google.com/sdk/gcloud/reference/beta/emulators) - Commands for running local Bigtable, Datastore, Firestore, Pub/Sub, and Spanner emulators.
 - [Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite) - Local emulators for Firestore, Cloud Functions, Pub/Sub, Authentication, and Cloud Storage.
 - [fake-gcs-server](https://github.com/fsouza/fake-gcs-server) - Local Cloud Storage API emulator for integration tests.
+- [Studio project check](https://traqxsoftware.com/firebase-studio-shutdown) - Free browser check of a project downloaded from Firebase Studio for closed Gemini models, known Next.js flaws, exposed keys and open database rules. A paid version adds Docker files.
 
 ## Cost & FinOps
 
